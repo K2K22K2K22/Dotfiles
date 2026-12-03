@@ -25,7 +25,7 @@ A collection of static and live wallpapers. Click any name to open the file.
 ## Wallpapers (59)
 
 - [Pxfuel](pxfuel.jpg)
-- [Snow](Snow)
+- [Snow](Snow.jpg)
 - [Wallhaven 0jqm7y (2560×1600)](wallhaven-0jqm7y_2560x1600.png)
 - [Wallhaven 13m9z9 (2560×1600)](wallhaven-13m9z9_2560x1600.png)
 - [Wallhaven 28el1y (2560×1600)](wallhaven-28el1y_2560x1600.png)
